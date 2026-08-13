@@ -134,5 +134,4 @@ Yashwanth Raj V T
 Data & Business Analyst
 
 📧 Email: yashwanthrajvt@gmail.com
-💼 LinkedIn: linkedin.com/in/yashwanth-raj
-🐙 GitHub: Add your GitHub profile link here
+💼 LinkedIn: linkedin.com/in/yashwanth-raj-v-t
